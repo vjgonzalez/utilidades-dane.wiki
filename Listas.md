@@ -1,11 +1,11 @@
 # Información general
 El módulo listas permite categorizar y etiquetar objetos, depende en gran parte del módulo persistencia.
 
-Las clases principales son [ItemLista](https://vjgonzalez.github.io/api/apidocs/index.html?ar/uba/fi/utilidadesdane/listas/ItemLista.html) y [ListaUtils](https://vjgonzalez.github.io/api/apidocs/index.html?ar/uba/fi/utilidadesdane/listas/ListaUtils.html).
+Las clases principales son [ItemLista](https://vjgonzalez.github.io/utilidades-dane/apidocs/index.html?ar/uba/fi/utilidadesdane/listas/ItemLista.html) y [ListaUtils](https://vjgonzalez.github.io/utilidades-dane/apidocs/index.html?ar/uba/fi/utilidadesdane/listas/ListaUtils.html).
 
 # ItemLista, categorías y etiquetas
 ## ItemLista
-Es la clase base de los objetos a ser clasificados, y extiende a su vez de [ObjetoPersistente](https://vjgonzalez.github.io/api/apidocs/index.html?ar/uba/fi/utilidadesdane/persistencia/ObjetoPersistente.html).<br/>
+Es la clase base de los objetos a ser clasificados, y extiende a su vez de [ObjetoPersistente](https://vjgonzalez.github.io/utilidades-dane/apidocs/index.html?ar/uba/fi/utilidadesdane/persistencia/ObjetoPersistente.html).<br/>
 Basta con hacer que una clase extienda `ItemLista `para que cuente con las funcionalidades del presente módulo.
 ## Categorías
 Las categorías permiten clasificar objetos ItemLista siguiendo las reglas a continuación:
