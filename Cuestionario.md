@@ -1,7 +1,7 @@
 # Información general
 El módulo cuestionario permite definir y presentar preguntas con formato multiple choice.
 
-La clases principales son [AdministradorCuestionario](https://vjgonzalez.github.io/api/apidocs/index.html?ar/uba/fi/utilidadesdane/cuestionario/AdministradorCuestionario.html) y [CuestionarioBaseActivity](https://vjgonzalez.github.io/api/apidocs/index.html?ar/uba/fi/utilidadesdane/cuestionario/CuestionarioBaseActivity.html):
+La clases principales son [AdministradorCuestionario](https://vjgonzalez.github.io/utilidades-dane/apidocs/index.html?ar/uba/fi/utilidadesdane/cuestionario/AdministradorCuestionario.html) y [CuestionarioBaseActivity](https://vjgonzalez.github.io/utilidades-dane/apidocs/index.html?ar/uba/fi/utilidadesdane/cuestionario/CuestionarioBaseActivity.html):
 
 Un cuestionario se define mediante un archivo XML y puede mostrarse tanto en un layout por defecto como en un layout custom.
 
