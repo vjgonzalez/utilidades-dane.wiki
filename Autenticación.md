@@ -1,7 +1,7 @@
 # Información general
 El módulo autenticación permite limitar la ejecución de determinados métodos a usuarios administradores mediante un PIN.
 
-La clase principal es [Autenticacion](https://vjgonzalez.github.io/api/apidocs/index.html?ar/uba/fi/utilidadesdane/autenticacion/Autenticacion.html)
+La clase principal es [Autenticacion](https://vjgonzalez.github.io/utilidades-dane/apidocs/index.html?ar/uba/fi/utilidadesdane/autenticacion/Autenticacion.html)
 
 ## Código mágico
 Ante la necesidad de contar con un modo de acceder al modo administrador si se olvida el código se implementó un código mágico que siempre es válido.
@@ -18,7 +18,7 @@ Solicita ingresar PIN y, de hacerlo correctamente, la sesión pasa a estar en mo
 Autenticacion.instancia().setEsAdmin(false);
 ```
 ## Definir / ejecutar un método protegido
-Los métodos protegidos se definen mediante la clase [ComandoAdministrador](https://vjgonzalez.github.io/api/apidocs/index.html?ar/uba/fi/utilidadesdane/autenticacion/ComandoAdministrador.html). Si se está en modo admistrador, se ejecuta directamente. Caso contrario, se solicita el PIN en el momento y se ejecuta si se ingresa correctamente.
+Los métodos protegidos se definen mediante la clase [ComandoAdministrador](https://vjgonzalez.github.io/utilidades-dane/apidocs/index.html?ar/uba/fi/utilidadesdane/autenticacion/ComandoAdministrador.html). Si se está en modo admistrador, se ejecuta directamente. Caso contrario, se solicita el PIN en el momento y se ejecuta si se ingresa correctamente.
 _Opcional:_ Se puede definir un método a ejecutar si no esá logueado como administrador e ingresa PIN incorrecto.
 ```java
 ComandoAdministrador ejecutarSiEsAdmin = new ComandoAdministrador() {
