@@ -1,7 +1,7 @@
 # Información general
 El módulo persistencia está implementado usando [Sugar ORM v1.5](http://satyan.github.io/sugar/).
 
-La clase principal es [ObjetoPersistente](https://vjgonzalez.github.io/api/apidocs/index.html?ar/uba/fi/utilidadesdane/persistencia/ObjetoPersistente.html):
+La clase principal es [ObjetoPersistente](https://vjgonzalez.github.io/utilidades-dane/apidocs/index.html?ar/uba/fi/utilidadesdane/persistencia/ObjetoPersistente.html):
 * Cualquier clase que la extienda automáticamente habilita persistencia para sus instancias
 * Implementa una serie de métodos auxiliares para obtener objetos persistidos
 
