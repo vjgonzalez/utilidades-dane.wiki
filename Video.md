@@ -2,11 +2,11 @@
 
 El módulo de video permite añadir un video como parte de una actividad.
 
-La clase principal es [VideoFragment](https://vjgonzalez.github.io/api/apidocs/index.html?ar/uba/fi/utilidadesdane/video/VideoFragment.html)
+La clase principal es [VideoFragment](https://vjgonzalez.github.io/utilidades-dane/apidocs/index.html?ar/uba/fi/utilidadesdane/video/VideoFragment.html)
 
 # Ejemplo de uso
 
-El video es un fragmento que se añade programáticamente a una vista raíz (por ejemplo, un LinearLayout). Opcionalmente, se puede añadir una acción a ejecutar automáticamente cuando el video finalice, a través de [addCallbackAction](https://vjgonzalez.github.io/api/apidocs/ar/uba/fi/utilidadesdane/video/VideoFragment.html#addCallbackAction-android.media.MediaPlayer.OnCompletionListener-)
+El video es un fragmento que se añade programáticamente a una vista raíz (por ejemplo, un LinearLayout). Opcionalmente, se puede añadir una acción a ejecutar automáticamente cuando el video finalice, a través de [addCallbackAction](https://vjgonzalez.github.io/utilidades-dane/apidocs/ar/uba/fi/utilidadesdane/video/VideoFragment.html#addCallbackAction-android.media.MediaPlayer.OnCompletionListener-)
 
 ```java
     @Override
