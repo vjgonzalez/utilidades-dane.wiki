@@ -8,6 +8,6 @@
   * [Autenticación](./Autenticaci%C3%B3n)
   * [Audio](./Audio)
   * [Cuestionario](./Cuestionario)
-  * [Video](./wiki/Video)
-  * [Listas](./wiki/Listas)
+  * [Video](./Video)
+  * [Listas](./Listas)
 * [Ejemplos de uso](./Ejemplos-de-uso)
